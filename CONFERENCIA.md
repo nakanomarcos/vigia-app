@@ -1,8 +1,8 @@
-# Lista de conferência por fase
+# Lista de conferência da instalação
 
-Use esta lista antes de entregar cada fase. Compare cada tela com as capturas da pasta `referencias/`, em largura de celular. Só avance de fase depois do ok de quem vai usar o aplicativo, testando com a mão esquerda no aparelho dele.
+Use esta lista antes de entregar o aplicativo construído de uma única vez. Compare cada tela com as capturas da pasta `referencias/`, em largura de celular. A validação de quem vai usar acontece no aplicativo pronto, testando com a mão esquerda no aparelho dele.
 
-## Regras que valem em todas as fases
+## Regras que valem em tudo
 
 - [ ] Motorzinho no canto inferior esquerdo, roda infinita aparentemente cortada pelas bordas, sem dentes, sem travessões, sem círculo pontilhado e sem peça triangular
 - [ ] Só 4 ícones de domínio visíveis no arco; girando com o polegar esquerdo aparecem todos; onde a roleta parar e assentar, o domínio abre, sem clicar
@@ -21,7 +21,7 @@ Use esta lista antes de entregar cada fase. Compare cada tela com as capturas da
 - [ ] Mesmo fato com o mesmo número em todas as telas, vindo de uma fonte só
 - [ ] Log registra o que a pessoa fez com o resultado, sem guardar corpo de e-mail nem texto sensível
 
-## Fase 1, esqueleto
+## Esqueleto
 
 - [ ] Primeira tela igual à referência: Calendário abrindo na Semana, roda grande à esquerda, dias como dentes radiais, sem cartões retangulares
 - [ ] Trilha de escalas Ano, Semestre, Trimestre, Mês, Semana, Dia e Horas, com zoom animado na própria roda
@@ -32,7 +32,7 @@ Use esta lista antes de entregar cada fase. Compare cada tela com as capturas da
 - [ ] Banco de dados próprio desde o nascimento; preferências, ordem e tema persistem
 - [ ] Teste com a mão esquerda: girar, parar no domínio e ele abrir, sem brigar com Configurações
 
-## Fase 2, sistema
+## Sistema
 
 - [ ] Vigia com resumo, última verificação, conexões e dashboards vigiadas, e-mails, lembretes e histórico de erros
 - [ ] Cota com anel, reset, contagem viva até o reset, selo de dado velho após 6 horas, ritmo e teto seguro aproximados com a data da base
@@ -41,7 +41,7 @@ Use esta lista antes de entregar cada fase. Compare cada tela com as capturas da
 - [ ] Configurações completas, seção por seção, controles à esquerda
 - [ ] Prévia do widget fiel nos três tamanhos, nomeando o que não couber com +N
 
-## Fase 3, Hub
+## Hub e migração
 
 - [ ] 7 dashboards separadas: Fórmula 1 e UFC são duas, nunca uma só
 - [ ] Contagens do Hub batendo na roda, na lista, em Configurações e no 2º plano
@@ -55,7 +55,7 @@ Use esta lista antes de entregar cada fase. Compare cada tela com as capturas da
 - [ ] Recuperação da Cachorra com checklist marcando junto nos Hábitos e data de tirar os pontos no Calendário
 - [ ] Migração uma dashboard por vez; antiga só arquivada depois da validação no celular
 
-## Fase 4, entrega
+## Entrega
 
 - [ ] Avisos no WhatsApp, no widget e dentro do aplicativo, com selo no ícone
 - [ ] Widget de verdade mostrando próximo item, pendências e cota com reset

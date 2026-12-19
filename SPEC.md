@@ -1,6 +1,6 @@
 # Vigia — Especificação
 
-Documento para o Muse de quem instala reconstruir o aplicativo na conta da pessoa. Siga esta especificação fielmente, em fases validadas no celular. Quando esta especificação e uma preferência de quem instala entrarem em conflito, pergunte antes de mudar.
+Documento para o Muse de quem instala reconstruir o aplicativo na conta da pessoa. Siga esta especificação fielmente, construindo o aplicativo inteiro de uma única vez, sem parar em fases. As capturas de referência já foram aprovadas por quem vai usar. Quando esta especificação e uma preferência de quem instala entrarem em conflito, pergunte antes de mudar.
 
 O nome **Vigia** é provisório: quem instala troca depois, nas Configurações. O domínio de monitoramento dentro do app também se chama Vigia.
 
@@ -270,9 +270,9 @@ Avisos em três canais: **WhatsApp** de quem usa, **widget** e **alerta dentro d
 
 O widget mostra **próximo item, pendências e cota com reset**, configurável, com prévia fiel nos três tamanhos antes de ir para a tela inicial. O que não couber aparece nomeado como "+N", nunca cortado. O próximo evento do widget é o mesmo do Calendário e do Hub, da mesma fonte. Sem leitura de cota, o widget diz que não há leitura, sem número inventado.
 
-## Auditoria antes de entregar cada fase
+## Auditoria antes de entregar
 
-Consistência é auditada, não presumida. Antes de entregar qualquer fase ou correção:
+Consistência é auditada, não presumida. Antes de entregar a construção ou qualquer correção:
 
 - Abrir **todas as telas, folhas e formulários** em largura de celular e ler as capturas um a um, incluindo formulário aberto e folha rolada até o fim.
 - Nada sobreposto, nada cortado, nada vazando, nenhum texto atravessando a folha interna, nenhum campo invadindo o vizinho, em todos os modos de aparência.
@@ -283,14 +283,13 @@ Consistência é auditada, não presumida. Antes de entregar qualquer fase ou co
 - Declarar o que foi visto visualmente e o que **não** foi provado no aparelho real: arrasto com o polegar esquerdo, inércia da roda, som, vibração, campos nativos de data do sistema, baixar arte ou foto e widget nativo só o celular confirma.
 - Não apresentar parcial, simulado ou velho como completo.
 
-## Fases de construção
+## Construção de uma única vez
 
-1. **Esqueleto**: motorzinho, Calendário/Semana, Hábitos, Configurações, modos de aparência, pílulas e banco de dados. Validar no celular: girar com o polegar esquerdo, parar no domínio e ele abrir, sem clicar.
-2. **Sistema**: Vigia, Cota, 2º plano e Skills de verdade, Configurações completas e especificação do widget com prévia. Validar no celular.
-3. **Hub**: as 7 dashboards recriadas uma por vez, migrando os dados reais de cada uma. A antiga só é arquivada depois de a pessoa validar a nova no celular.
-4. **Entrega**: avisos no WhatsApp, widget de verdade e rotinas ligadas, com validação final usando a mão esquerda.
+Construa o aplicativo **inteiro de uma única vez**, sem parar em fases e sem pedir validação no meio: esqueleto, sistema, Hub com as 7 dashboards separadas, avisos, widget e rotinas.
 
-Não avançar de fase sem a validação da anterior no celular de quem usa.
+Na mesma instalação, migre os dados reais das dashboards que a pessoa já tem, uma por vez, nesta ordem de cuidado: backup dos dados da antiga, leitura dos dados reais, lançamento no banco do Vigia e conferência dos números dos dois lados. As dashboards antigas continuam existindo: só arquive uma antiga depois que a pessoa validar a nova no celular e disser que pode. Nunca apague nada na instalação.
+
+A validação dele acontece no aplicativo pronto, usando a mão esquerda. Correções depois da entrega seguem a mesma auditoria.
 
 ## Dados de exemplo e backup
 

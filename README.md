@@ -26,16 +26,13 @@ Isso significa três coisas:
 2. O app nasce **vazio**: nenhum dado de outra pessoa vem junto. Os dados reais são migrados depois, um por vez, a partir do que a pessoa já tem.
 3. As dashboards e rotinas que a pessoa já usa **continuam existindo** até cada uma ser validada dentro do Vigia. Só depois de validar é que a antiga é arquivada.
 
-## Fases da instalação
+## Instalação de uma única vez
 
-A construção é feita em fases, com validação no celular entre uma e outra. Não construir tudo de uma vez.
+O aplicativo é construído **inteiro, de uma única vez**: esqueleto, sistema, Hub com as 7 dashboards, avisos, widget e rotinas, sem parar em fases. As capturas de referência já foram aprovadas por quem vai usar.
 
-1. **Esqueleto**: motorzinho, Calendário/Semana, Hábitos, Configurações, temas e interruptores, com banco de dados próprio.
-2. **Sistema**: Vigia, Cota, 2º plano e Skills de verdade, Configurações completas e a prévia do widget.
-3. **Hub**: as 7 dashboards recriadas uma por vez, migrando os dados reais de cada uma, validando no celular antes de arquivar a antiga.
-4. **Entrega**: avisos no WhatsApp, widget de verdade e rotinas ligadas, com o teste final usando a mão esquerda.
+A migração dos dados reais acontece na mesma instalação, dashboard por dashboard, com backup antes e conferência dos números dos dois lados. As dashboards antigas continuam existindo até ele validar as novas no celular e mandar arquivar.
 
-Critério de sucesso da primeira fase: girar o motorzinho com o polegar esquerdo, parar no domínio e ele abrir, sem clicar e sem brigar com o botão de Configurações no centro.
+Critério de sucesso: girar o motorzinho com o polegar esquerdo, parar no domínio e ele abrir, sem clicar e sem brigar com o botão de Configurações no centro.
 
 ## Arquivos deste pacote
 
@@ -50,5 +47,5 @@ Nenhum arquivo deste pacote contém dado pessoal, senha, número de protocolo ou
 ## Referências e conferência
 
 - A pasta `referencias/` traz capturas reais do protótipo em largura de celular. Compare cada tela construída com a captura correspondente. As capturas mostram dados de exemplo rotulados só como desenho: o aplicativo instalado nasce sem nenhum dado de exemplo.
-- O arquivo `CONFERENCIA.md` é a lista de testes obrigatória antes de entregar cada fase, incluindo backup completo dos dados e ajustes.
+- O arquivo `CONFERENCIA.md` é a lista de testes obrigatória antes de entregar, incluindo backup completo dos dados e ajustes.
 - Quem instala pode fazer a própria cópia deste repositório e atualizar a especificação a cada mudança, guardando o caminho de volta a uma versão anterior.
