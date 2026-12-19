@@ -28,6 +28,7 @@ Use esta lista antes de entregar o aplicativo construído de uma única vez. Com
 - [ ] Hábitos com checklist tocável
 - [ ] Configurações com Geral, Aparência e Ajuda funcionando de verdade, cada controle respondendo na hora e salvando só o campo tocado
 - [ ] Temas Padrão, Matrix, Matrix Light, Neon, Oceano, Pôr do sol, Grafite e Papel, com prévia fiel; tema não se aplica às pílulas
+- [ ] Tema Matrix com as letrinhas caindo visíveis atrás da engrenagem, texto legível, e controle de opacidade do fundo do tema em Aparência com prévia ao vivo, padrão visível e persistindo
 - [ ] Meus papéis de parede: enviar imagem, grade, prévia, opacidade ajustável, remover e voltar ao tema, persistindo ao fechar e reabrir
 - [ ] Banco de dados próprio desde o nascimento; preferências, ordem e tema persistem
 - [ ] Teste com a mão esquerda: girar, parar no domínio e ele abrir, sem brigar com Configurações

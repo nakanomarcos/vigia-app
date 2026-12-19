@@ -83,7 +83,7 @@ Lista suas skills, as ligadas primeiro, com busca.
 Toque no centro do motorzinho. Cada linha abre sua seção, com voltar à esquerda. O que você mais vai usar:
 
 - **Geral**: nome do aplicativo, em qual tela ele abre, ordem das telas, som e vibração.
-- **Aparência**: os temas, incluindo Matrix e Matrix Light. Toque num tema para ver a prévia antes de aplicar; cancelar não muda nada. Em **Meus papéis de parede** você envia suas próprias imagens, escolhe a opacidade e pode remover e voltar ao fundo do tema.
+- **Aparência**: os temas, incluindo Matrix e Matrix Light. Toque num tema para ver a prévia antes de aplicar; cancelar não muda nada. No tema **Matrix**, as letrinhas verdes caem atrás da tela. Se estiverem fracas ou fortes demais, ajuste a **opacidade do fundo** ali mesmo em Aparência, vendo a prévia antes de aplicar. Em **Meus papéis de parede** você envia suas próprias imagens, escolhe a opacidade delas e pode remover e voltar ao fundo do tema.
 - **Avisos**: WhatsApp, widget e alerta dentro do aplicativo, horários e marcos da cota.
 - **Hub**: ordem das dashboards, mostrar ou esconder e lembretes de cada uma.
 - **Dados e log**: contagens, o registro do que você fez com o resultado e a **cópia de segurança**. Baixar cópia guarda todos os seus dados e ajustes num arquivo. Importar cópia mostra a conferência antes de gravar qualquer coisa.

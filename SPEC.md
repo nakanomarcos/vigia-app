@@ -101,7 +101,8 @@ Aparência mora num lugar só, **Configurações › Aparência**. Um modo muda 
 Modos:
 
 - **Padrão**, com Sistema, Claro e Escuro.
-- **Matrix**: fundo escuro com chuva de código verde.
+- **Matrix**: fundo escuro com chuva de código verde **visível de verdade**, letrinhas caindo perceptíveis atrás da engrenagem em largura de celular, sem apagar a leitura do texto e dos dentes. Chuva fraca demais, parada ou escondida atrás de camada opaca é defeito: este é o tema mais importante para quem usa.
+- **Opacidade do fundo do tema ajustável** em Configurações › Aparência: controle de transparência/intensidade do fundo e da chuva, com prévia fiel ao vivo antes de aplicar, padrão visível, persistindo no banco. Separado do controle de opacidade do papel de parede enviado. Com reduzir movimento ligado, a chuva para ou fica estática, e isso fica claro na tela.
 - **Matrix Light**: Matrix claro que não dói os olhos, visual de papel de formulário contínuo, **zero branco puro**.
   - Fundo `#DFE7E1`; superfícies, cartões e aro `#EAF0EB`; passar o dedo ou focar `#D2DFD5`; bordas `#B6C9BC`; borda forte `#8AA693`.
   - Texto `#0B1F14`; texto secundário `#395745`; texto apagado `#647D6D`.
