@@ -24,7 +24,6 @@ Regras durante todo o processo:
 - Meu objetivo é economizar tokens. Fórmula 1 e UFC começam desligadas, atualizar é só manual no botão ↻, buscando direto nas fontes oficiais, formula1.com e ufc.com.br, de forma determinística e sem acordar agente. Abrir tela nunca busca dado nem gasta token.
 - A varredura de erros das dashboards passa a ser semanal e depois de qualquer edição, não duas vezes por dia.
 - Não recrie nenhuma rotina que esteja desligada ou encerrada sem o meu sim. Na dúvida, pergunte antes.
-- Cartola acabou, não entra em nada.
 - A tabelinha do negócio de doces começa vazia por escolha minha, não restaure conteúdo sozinho. Dashboard de encomendas apagada não volta sem o meu sim.
 - O nome Vigia é provisório, eu troco depois nas Configurações.
 - Não vêm papéis de parede embutidos. Mantenha os temas, incluindo Matrix e Matrix Light, e a opção Meus papéis de parede para eu enviar os meus.
