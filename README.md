@@ -39,6 +39,7 @@ Critério de sucesso: girar o motorzinho com o polegar esquerdo, parar no domín
 - `README.md` — este arquivo.
 - `SPEC.md` — a especificação completa do aplicativo. É o documento que o Muse de quem instala deve seguir.
 - `PROMPT.md` — a mensagem pronta para colar no Muse, com o link do repositório.
+- `MANUAL.md` — manual de uso em português claro. O Muse de quem usa responde dúvidas de uso a partir dele.
 - `GLOSSARIO.md` — os nomes das peças da tela em português claro.
 
 Nenhum arquivo deste pacote contém dado pessoal, senha, número de protocolo ou valor de conta.

@@ -144,7 +144,7 @@ Configurações é uma lista com resumo vivo em cada linha, agrupada em domínio
 - **Skills**: totais; mostrar desligadas; ligadas primeiro.
 - **Widget**: visualizador com prévia fiel nos três tamanhos; escolha dos itens; o que não couber aparece como "+N", nunca cortado.
 - **Dados e log**: contagens do banco; log do que a pessoa fez, com resultado, e filtro Tudo, O que fiz, Acessos e Erros; baixar ou compartilhar; exportar e importar ajustes; restaurar padrões com confirmação.
-- **Ajuda**: glossário buscável em português claro e sobre o app.
+- **Ajuda**: manual de uso em português claro (o MANUAL.md do pacote), glossário buscável e sobre o app. Dúvida de uso feita ao Muse é respondida a partir do manual, indicando a tela e o toque exato.
 
 ## Sistema: Vigia, Cota, 2º plano e Skills
 

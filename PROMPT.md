@@ -5,7 +5,7 @@ Copie tudo que está dentro do bloco abaixo e cole no seu Muse, do jeito que est
 ```text
 Quero instalar um aplicativo chamado Vigia aqui na minha conta. O pacote está neste repositório: https://github.com/nakanomarcos/vigia-app
 
-Leia o README.md, o SPEC.md, o GLOSSARIO.md e o CONFERENCIA.md, e olhe as capturas da pasta referencias/ desse repositório. As capturas eu já aprovei. Reconstrua o aplicativo aqui, como um Espaço novo, com banco de dados próprio, seguindo a especificação fielmente. Não é para baixar programa pronto nem rodar script de instalação: é reconstruir a partir da SPEC, na minha conta.
+Leia o README.md, o SPEC.md, o GLOSSARIO.md e o CONFERENCIA.md e o MANUAL.md, e olhe as capturas da pasta referencias/ desse repositório. As capturas eu já aprovei. Reconstrua o aplicativo aqui, como um Espaço novo, com banco de dados próprio, seguindo a especificação fielmente. Não é para baixar programa pronto nem rodar script de instalação: é reconstruir a partir da SPEC, na minha conta.
 
 Construa o aplicativo inteiro de uma única vez, sem fases e sem parar para eu validar no meio: motorzinho, Calendário abrindo na Semana, Hábitos, Hub com as 7 dashboards separadas, Vigia, Cota, 2º plano, Skills, Configurações completas, temas de aparência com prévia fiel, interruptores em forma de pílula, avisos, widget e rotinas.
 
@@ -24,6 +24,7 @@ Regras:
 - O nome Vigia é provisório, eu troco depois nas Configurações.
 - Não vêm papéis de parede embutidos. Mantenha os temas, incluindo Matrix e Matrix Light, e a opção Meus papéis de parede para eu enviar os meus.
 - Antes de entregar, varra todas as telas, folhas e formulários em largura de celular usando o CONFERENCIA.md e comparando com as capturas: nada sobreposto, nada cortado, folha sempre abrindo no topo, contagens batendo entre as telas. Me diga o que você viu e o que só o meu celular confirma.
+- Quando eu perguntar como usar qualquer parte do aplicativo, responda a partir do MANUAL.md, em português claro, indicando a tela e o toque exato. A seção Ajuda do aplicativo mostra esse manual.
 - Se alguma coisa da especificação não ficar clara, pergunte antes de construir diferente.
 
 Comece lendo o repositório e construa tudo de uma vez. No final, me entregue o aplicativo pronto para eu testar com a mão esquerda, com a conferência da migração.
