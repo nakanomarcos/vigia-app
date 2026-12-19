@@ -291,3 +291,11 @@ Consistência é auditada, não presumida. Antes de entregar qualquer fase ou co
 4. **Entrega**: avisos no WhatsApp, widget de verdade e rotinas ligadas, com validação final usando a mão esquerda.
 
 Não avançar de fase sem a validação da anterior no celular de quem usa.
+
+## Dados de exemplo e backup
+
+- O aplicativo instalado nasce **sem nenhum dado de exemplo**: banco vazio, nenhum evento, hábito, conta, protocolo ou leitura inventados, nenhum selo "Exemplo". As capturas da pasta `referencias/` mostram o protótipo com dados de exemplo rotulados e servem só como referência visual de desenho, nunca como dado para semear.
+- Os dados reais entram só pela migração das dashboards que a pessoa já tem, uma por vez, ou pelo uso dela.
+- **Backup completo dentro do aplicativo**, em Configurações › Dados e log: exportar uma cópia de segurança com todos os dados e ajustes do banco em arquivo, baixar ou compartilhar esse arquivo, e importar uma cópia anterior com tela de conferência mostrando o que vai entrar antes de gravar, com confirmação à esquerda. Importar nunca apaga o que existe sem a pessoa confirmar.
+- A cópia de segurança é da pessoa: ela guarda onde quiser e usa para restaurar ou levar o aplicativo para outra conta.
+- **Atualizações próprias**: o repositório é a receita versionada. Quem instala pode fazer a própria cópia do repositório, pedir ao Muse dele para atualizar a especificação a cada mudança que fizer no aplicativo e voltar a uma versão anterior se uma atualização der errado. O aplicativo dele e a receita dele evoluem juntos, sem depender de quem entregou.

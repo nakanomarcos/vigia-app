@@ -5,7 +5,7 @@ Copie tudo que está dentro do bloco abaixo e cole no seu Muse, do jeito que est
 ```text
 Quero instalar um aplicativo chamado Vigia aqui na minha conta. O pacote está neste repositório: https://github.com/nakanomarcos/vigia-app
 
-Leia o README.md, o SPEC.md e o GLOSSARIO.md desse repositório e reconstrua o aplicativo aqui, como um Espaço novo, com banco de dados próprio e vazio, seguindo a especificação fielmente. Não é para baixar programa pronto nem rodar script de instalação: é reconstruir a partir da SPEC, na minha conta.
+Leia o README.md, o SPEC.md, o GLOSSARIO.md e o CONFERENCIA.md, e olhe as capturas da pasta referencias/ desse repositório e reconstrua o aplicativo aqui, como um Espaço novo, com banco de dados próprio e vazio, seguindo a especificação fielmente. Não é para baixar programa pronto nem rodar script de instalação: é reconstruir a partir da SPEC, na minha conta.
 
 Eu uso a mão esquerda para praticamente tudo, então as regras de lado esquerdo da especificação são inegociáveis: motorzinho no canto inferior esquerdo, botões e interruptores sempre à esquerda, nada importante na borda direita. Também são inegociáveis: folha interna sempre abrindo no topo, nada sobreposto nem vazando em largura de celular, interruptor só em Configurações ou dentro da folha interna, e abrir tela nunca gastando token.
 
@@ -25,6 +25,8 @@ Regras durante todo o processo:
 - A varredura de erros das dashboards passa a ser semanal e depois de qualquer edição, não duas vezes por dia.
 - Não recrie nenhuma rotina que esteja desligada ou encerrada sem o meu sim. Na dúvida, pergunte antes.
 - A tabelinha do negócio de doces começa vazia por escolha minha, não restaure conteúdo sozinho. Dashboard de encomendas apagada não volta sem o meu sim.
+- O aplicativo nasce sem nenhum dado de exemplo. As capturas de referência mostram exemplo rotulado só como desenho, nunca como dado para semear.
+- Inclua backup completo em Configurações: exportar cópia com dados e ajustes, baixar ou compartilhar, e importar com tela de conferência antes de gravar.
 - O nome Vigia é provisório, eu troco depois nas Configurações.
 - Não vêm papéis de parede embutidos. Mantenha os temas, incluindo Matrix e Matrix Light, e a opção Meus papéis de parede para eu enviar os meus.
 - Antes de entregar cada fase, varra todas as telas, folhas e formulários em largura de celular: nada sobreposto, nada cortado, folha sempre abrindo no topo, contagens batendo entre as telas. Me diga o que você viu e o que só o meu celular confirma.

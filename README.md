@@ -45,3 +45,10 @@ Critério de sucesso da primeira fase: girar o motorzinho com o polegar esquerdo
 - `GLOSSARIO.md` — os nomes das peças da tela em português claro.
 
 Nenhum arquivo deste pacote contém dado pessoal, senha, número de protocolo ou valor de conta.
+
+
+## Referências e conferência
+
+- A pasta `referencias/` traz capturas reais do protótipo em largura de celular. Compare cada tela construída com a captura correspondente. As capturas mostram dados de exemplo rotulados só como desenho: o aplicativo instalado nasce sem nenhum dado de exemplo.
+- O arquivo `CONFERENCIA.md` é a lista de testes obrigatória antes de entregar cada fase, incluindo backup completo dos dados e ajustes.
+- Quem instala pode fazer a própria cópia deste repositório e atualizar a especificação a cada mudança, guardando o caminho de volta a uma versão anterior.
