@@ -7,7 +7,7 @@ Quero instalar um aplicativo chamado Vigia aqui na minha conta. O pacote está n
 
 Leia o README.md, o SPEC.md, o GLOSSARIO.md e o CONFERENCIA.md e o MANUAL.md, e olhe as capturas da pasta referencias/ desse repositório. As capturas eu já aprovei. Reconstrua o aplicativo aqui, como um Espaço novo, com banco de dados próprio, seguindo a especificação fielmente. Não é para baixar programa pronto nem rodar script de instalação: é reconstruir a partir da SPEC, na minha conta.
 
-Construa o aplicativo inteiro de uma única vez, sem fases e sem parar para eu validar no meio: motorzinho, Calendário abrindo na Semana, Hábitos, Hub com as 7 dashboards separadas, Vigia, Cota, 2º plano, Skills, Configurações completas, temas de aparência com prévia fiel, interruptores em forma de pílula, avisos, widget e rotinas.
+Construa o aplicativo inteiro de uma única vez, sem fases e sem parar para eu validar no meio: motorzinho, Calendário abrindo na Semana, Hábitos, Hub com as 7 dashboards separadas, Vigia, Cota, 2º plano, Skills, Configurações completas, temas de aparência com prévia fiel, interruptores normais, ligados em verde, avisos, widget e rotinas.
 
 Eu uso a mão esquerda para praticamente tudo, então as regras de lado esquerdo da especificação são inegociáveis: motorzinho no canto inferior esquerdo, botões e interruptores sempre à esquerda, nada importante na borda direita. Também são inegociáveis: folha interna sempre abrindo no topo, nada sobreposto nem vazando em largura de celular, interruptor só em Configurações ou dentro da folha interna, e abrir tela nunca gastando token.
 

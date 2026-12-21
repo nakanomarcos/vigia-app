@@ -83,16 +83,13 @@ A primeira tela é o desenho de referência **inteiro espelhado para a esquerda*
 - Formulários dentro da folha: grade que nunca sobrepõe campos em largura de celular; campo longo, como mês e data, ocupa a linha inteira quando precisar.
 - Botões de confirmar, fechar e excluir à esquerda. Exclusão pede confirmação, à esquerda.
 
-## Interruptores: a pílula Matrix
+## Interruptores normais, ligados em verde
 
-Todos os interruptores do app são a **pílula do Matrix**: uma cápsula vermelha e azul.
+Todos os interruptores do app são **interruptores normais**, iguais aos do Órbita: trilho arredondado com bolinha, **ligado fica verde**, desligado fica cinza neutro. Quem usa testou a pílula Matrix e não gostou: nada de cápsula vermelha/azul nem efeito de código no interruptor.
 
-- Parada, a cápsula é **normal e realista, vermelha inteira quando ligada e azul inteira quando desligada, sem código visível**.
-- Só ao tocar acontece o efeito Matrix: código verde correndo **contido dentro da silhueta da pílula, sem vazar**, e a cor muda completamente para a outra. Transição em torno de 720ms.
 - **Nenhum interruptor espalhado**: interruptor só existe em **Configurações ou dentro da folha interna**. Dente de domínio e linha de lista mostram título e estado; tocar abre a folha com o liga/desliga. Pendências igual, dentro do acordeão ou da folha.
-- Pílula sempre **à esquerda**, rótulo depois, ao alcance do polegar.
-- **O tema não se aplica às pílulas.** Em qualquer modo de aparência, inclusive Matrix e Matrix Light, a pílula continua vermelha ligada e azul desligada, realista, com efeito só ao tocar.
-- A pílula nunca vaza da tela: em nomes compridos, o título quebra de linha e a pílula fica contida, legível e tocável.
+- Interruptor sempre **à esquerda**, rótulo depois, ao alcance do polegar, respondendo na hora e gravando só o campo tocado.
+- O interruptor nunca vaza da tela: em nomes compridos, o título quebra de linha e o interruptor fica contido, legível e tocável.
 
 ## Aparência: um lugar só
 
@@ -113,7 +110,6 @@ Modos:
   - Botões redondos de subir e descer `#EAF0EB`, borda `#B6C9BC`, setas `#2B4636`. Ícone de domínio com borda `#078340` e fundo `rgba(7,131,64,0.08)`.
   - Cores com significado só onde têm significado: vermelho `#B91C1C` só para erro, alerta e desligar; azul `#1D4ED8` só para informação, conexão e restaurar. Nunca enfeitando menus.
   - Imagem decorativa que exista no escuro vira, no claro, silhueta ou marca d'água com opacidade 0.07 e filtro `invert(1) hue-rotate(180deg)`. Não inventar imagem se não houver.
-  - **As pílulas não são tocadas pelo Matrix Light**, como em todos os modos.
 - **Neon**, **Oceano**, **Pôr do sol**, **Grafite** e **Papel**.
 
 Matrix é só um dos modos, sem sazonalidade: nenhum tema troca sozinho por estação ou data.
@@ -149,7 +145,7 @@ Configurações é uma lista com resumo vivo em cada linha, agrupada em domínio
 
 ## Sistema: Vigia, Cota, 2º plano e Skills
 
-Os quatro domínios do sistema seguem a mesma engrenagem esquerda. Dente mostra título e estado; tocar abre a folha com a pílula à esquerda.
+Os quatro domínios do sistema seguem a mesma engrenagem esquerda. Dente mostra título e estado; tocar abre a folha com o interruptor à esquerda.
 
 ### Vigia
 
@@ -278,7 +274,7 @@ Consistência é auditada, não presumida. Antes de entregar a construção ou q
 - Abrir **todas as telas, folhas e formulários** em largura de celular e ler as capturas um a um, incluindo formulário aberto e folha rolada até o fim.
 - Nada sobreposto, nada cortado, nada vazando, nenhum texto atravessando a folha interna, nenhum campo invadindo o vizinho, em todos os modos de aparência.
 - Provar a rolagem: rolar uma folha até o fim, sair, abrir outra e ela começar no topo. Repetir em pelo menos três folhas diferentes, mais uma seção de Configurações voltando para a lista.
-- Botões e pílulas à esquerda; pílula só em Configurações ou folha interna; tema sem tocar nas pílulas.
+- Botões e interruptores à esquerda; interruptor só em Configurações ou folha interna; ligado verde, desligado cinza.
 - Contagens e totais batendo entre domínio, Configurações e widget, de uma fonte só. Preferência de abertura obedecida. Interruptor respondendo na hora e persistindo depois de fechar e reabrir.
 - Log registrando ação com resultado.
 - Declarar o que foi visto visualmente e o que **não** foi provado no aparelho real: arrasto com o polegar esquerdo, inércia da roda, som, vibração, campos nativos de data do sistema, baixar arte ou foto e widget nativo só o celular confirma.

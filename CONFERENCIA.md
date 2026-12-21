@@ -9,7 +9,7 @@ Use esta lista antes de entregar o aplicativo construído de uma única vez. Com
 - [ ] Expandido ao girar, recolhido compacto ao parar, sem cobrir Configurações no centro
 - [ ] Ao selecionar, breve esmaecida na tela, nunca nos ícones
 - [ ] Botões, voltar, fechar, confirmar e interruptores sempre à esquerda; nada importante na borda direita
-- [ ] Interruptor é a pílula: parada vermelha ligada, azul desligada, realista, sem código visível; efeito só ao tocar, contido dentro da pílula
+- [ ] Interruptor normal igual ao do Órbita: ligado verde, desligado cinza, sem cápsula nem efeito de código
 - [ ] Interruptor só em Configurações ou dentro da folha interna, nunca espalhado nas telas
 - [ ] Folha interna sobe de baixo, fundo opaco sem texto de trás vazando, e **sempre abre no topo**, inclusive reabrindo a mesma folha depois de rolar até o fim
 - [ ] Trocar de tela ou de seção sempre abre no topo
@@ -27,7 +27,7 @@ Use esta lista antes de entregar o aplicativo construído de uma única vez. Com
 - [ ] Trilha de escalas Ano, Semestre, Trimestre, Mês, Semana, Dia e Horas, com zoom animado na própria roda
 - [ ] Hábitos com checklist tocável
 - [ ] Configurações com Geral, Aparência e Ajuda funcionando de verdade, cada controle respondendo na hora e salvando só o campo tocado
-- [ ] Temas Padrão, Matrix, Matrix Light, Neon, Oceano, Pôr do sol, Grafite e Papel, com prévia fiel; tema não se aplica às pílulas
+- [ ] Temas Padrão, Matrix, Matrix Light, Neon, Oceano, Pôr do sol, Grafite e Papel, com prévia fiel
 - [ ] Tema Matrix com as letrinhas caindo visíveis atrás da engrenagem, texto legível, e controle de opacidade do fundo do tema em Aparência com prévia ao vivo, padrão visível e persistindo
 - [ ] Meus papéis de parede: enviar imagem, grade, prévia, opacidade ajustável, remover e voltar ao tema, persistindo ao fechar e reabrir
 - [ ] Banco de dados próprio desde o nascimento; preferências, ordem e tema persistem

@@ -25,12 +25,12 @@ Cada tela tem uma roda grande encostada na esquerda, com os itens como dentes. G
 
 Ao tocar num item, sobe uma folha de baixo para cima com o detalhe. É nela que ficam os botões de ligar e desligar e as ações daquele item. Para fechar, desça a folha ou toque em voltar, sempre do lado esquerdo. A folha sempre abre no topo, nunca no meio.
 
-## Os interruptores em forma de pílula
+## Os interruptores
 
-- **Pílula vermelha: ligado.**
-- **Pílula azul: desligado.**
-- Toque na pílula para trocar. O efeito de código aparece só no toque.
-- Pílula só existe em Configurações ou dentro da folha interna. Na tela principal você vê o estado, toca para abrir a folha e lá liga ou desliga.
+- **Verde: ligado.**
+- **Cinza: desligado.**
+- Toque no interruptor para trocar.
+- Interruptor só existe em Configurações ou dentro da folha interna. Na tela principal você vê o estado, toca para abrir a folha e lá liga ou desliga.
 
 ## Calendário
 
@@ -76,7 +76,7 @@ Lista o que roda sozinho, separando o que é script sem custo de token do que é
 
 Lista suas skills, as ligadas primeiro, com busca.
 
-**Skill não se cria dentro do Vigia.** Quem cria é o seu Muse. Peça a ele: "Cria uma skill nova pra mim que faça o seguinte: ..." e descreva o que você quer. Se a skill já existir num link, cole o link e peça para instalar. Depois abra o domínio Skills no Vigia, toque no **↻** para a lista atualizar, toque na skill nova e ligue na pílula dentro da folha.
+**Skill não se cria dentro do Vigia.** Quem cria é o seu Muse. Peça a ele: "Cria uma skill nova pra mim que faça o seguinte: ..." e descreva o que você quer. Se a skill já existir num link, cole o link e peça para instalar. Depois abra o domínio Skills no Vigia, toque no **↻** para a lista atualizar, toque na skill nova e ligue no interruptor dentro da folha.
 
 ## Configurações
 
@@ -96,7 +96,7 @@ Na tela inicial do celular, o widget mostra o próximo item, as pendências e a 
 ## Se você se perder
 
 - **Não acho uma tela**: gire o motorzinho devagar, as 7 telas passam pelo arco. Configurações é sempre o centro.
-- **Não acho onde liga e desliga**: toque no item para abrir a folha interna, a pílula fica lá dentro, à esquerda. Ou abra Configurações.
+- **Não acho onde liga e desliga**: toque no item para abrir a folha interna, o interruptor fica lá dentro, à esquerda. Ou abra Configurações.
 - **A tela abriu no meio**: não era para acontecer, folha sempre abre no topo. Feche e abra de novo; se repetir, conte ao seu Muse em qual tela foi.
 - **Um número parece errado**: confira o horário da última atualização na própria tela. Dado velho tem selo. Toque no ↻ para atualizar quando houver.
 - **Quero mudar alguma coisa no aplicativo**: peça ao seu Muse descrevendo o que você quer. Ele deve atualizar a especificação junto, para a mudança ficar guardada e poder voltar atrás se der errado.

@@ -15,8 +15,7 @@ Os nomes das peças da tela, em português claro. Quando um termo aparecer numa 
 - **Acordeão**: lista que abre e fecha por partes, como uma sanfona. Fechado mostra só o título e a contagem; tocar abre o detalhe. Pendências e seções de Configurações funcionam assim.
 - **Selo**: o marcadorzinho sobre um ícone ou linha avisando que algo espera, mudou ou está velho. Exemplo: o selo de dado velho na Cota depois de 6 horas sem leitura.
 - **Prévia fiel**: a amostra exata de como algo vai ficar antes de aplicar, no tamanho real. Vale para temas, papéis de parede e widget. Cancelar na prévia não muda nada.
-- **Pílula**: o interruptor do app, uma cápsula vermelha quando ligada e azul quando desligada, com efeito Matrix só ao tocar. Mora só em Configurações ou dentro da folha interna, sempre à esquerda.
-- **Interruptor**: o liga/desliga de qualquer coisa. No Vigia, todo interruptor é uma pílula.
+- **Interruptor**: o liga/desliga de qualquer coisa. Verde é ligado, cinza é desligado. Mora só em Configurações ou dentro da folha interna, sempre à esquerda.
 - **Véu**: a camada que escurece e desfoca a tela de trás quando uma folha interna abre, para o texto de trás não atravessar a leitura.
 
 ## Gestos
@@ -53,7 +52,7 @@ Os nomes das peças da tela, em português claro. Quando um termo aparecer numa 
 
 - **Tema ou modo**: o conjunto de cores e fundo do app inteiro, escolhido num lugar só, em Configurações › Aparência. Um modo muda tudo; não existe tema por domínio.
 - **Matrix**: o tema escuro com chuva de código verde.
-- **Matrix Light**: o Matrix claro, verde-sálvia sem branco puro, para não doer os olhos. Não muda as pílulas.
+- **Matrix Light**: o Matrix claro, verde-sálvia sem branco puro, para não doer os olhos.
 - **Chuva de código**: as fileiras de caracteres verdes caindo no fundo dos temas Matrix. No Matrix Light ela é só marca d'água discreta.
 - **Papel de parede**: imagem de fundo atrás do conteúdo. O Vigia não traz papéis embutidos; em Meus papéis de parede você envia os seus, com opacidade ajustável.
 - **Opacidade**: o quanto o fundo aparece. Pouca opacidade, fundo discreto; muita, fundo forte. A leitura tem que continuar boa em qualquer ajuste.
